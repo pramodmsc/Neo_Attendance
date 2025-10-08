@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Attendance</string>
+    <string name="student_registration">Student Registration</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="roll_number">Roll Number</string>
+    <string name="email_id">Email ID</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="register_student">Register Student</string>
+    <string name="view_all">View All</string>
+    <string name="registered_students">Registered Students</string>
+    <string name="no_students_registered">No students registered</string>
+    <string name="logic_ai_attendance_nsystem">Logic AI Attendance\nSystem</string>
+    <string name="register">Register</string>
+    <string name="attendance">Attendance</string>
+    <string name="name">Name</string>
+    <string name="roll_no">Roll No</string>
+    <string name="date">Date</string>
+    <string name="delete">Delete</string>
+</resources>
